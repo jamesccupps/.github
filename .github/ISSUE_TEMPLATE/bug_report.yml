@@ -1,0 +1,61 @@
+name: Bug report
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time!
+
+        Several of these tools work on real networks, buildings and devices. **Leave out anything that identifies yours**
+        (addresses, device or point names, passwords, keys): replace them with placeholders.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen, if you know
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. …
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Help → About in the app, the release you downloaded, or "the website" for one that runs in the browser
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where you run it
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux
+        - macOS
+        - Raspberry Pi
+        - In a browser on a computer
+        - In a browser on a phone or tablet
+        - Something else (say below)
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, if it runs in one
+      placeholder: Chrome 143, Firefox 146, Safari on iPhone …
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: >
+        Screenshots and error messages help. A log or a saved file can hold your own addresses and names: look it over
+        before attaching it.

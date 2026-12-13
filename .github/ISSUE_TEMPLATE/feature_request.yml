@@ -1,0 +1,25 @@
+name: Idea or feature request
+description: Something it could do, or do better
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. The project's README (and its ROADMAP, if it has one) says what it does and what's already
+        planned.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like it to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What are you trying to get done?
+      description: The job behind the idea helps more than the exact button. There may be a simpler way to get there.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: How another program does it, a sketch, a screenshot.

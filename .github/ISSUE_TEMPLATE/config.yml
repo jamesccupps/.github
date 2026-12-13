@@ -1,0 +1,7 @@
+# The default issue forms for every jamesccupps repository that has none of its own.
+# Blank issues stay allowed: a plain question shouldn't have to fit a form.
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/jamesccupps/.github/blob/main/SECURITY.md
+    about: Please report it privately (the project's Security tab, or email), not in a public issue.
